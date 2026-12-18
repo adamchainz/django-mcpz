@@ -408,7 +408,7 @@ class KeyTests(ElicitationTestCase):
             == "Tool 'ask_twice_under_one_key' raised an exception"
         )
         exc_info = logs.records[0].exc_info
-        assert exc_info is not None
+        assert exc_info
         assert str(exc_info[1]) == (
             "Two elicit() calls in the tool 'ask_twice_under_one_key' asked"
             " under the key 'same'. Each question needs its own key, since"
