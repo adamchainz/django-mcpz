@@ -15,4 +15,5 @@ django-mcpz documentation
    protocol
    deployment
    example_project
+   learning_resources
    changelog
